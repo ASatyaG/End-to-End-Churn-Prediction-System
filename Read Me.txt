@@ -1,0 +1,26 @@
+Project Documentation: Telecom Churn Prediction
+Tech Stack: Python (Scikit-Learn, Pandas), PostgreSQL, Power BI
+
+1. Executive Summary
+Developed an end-to-end machine learning pipeline to predict customer attrition (churn) for a telecommunications provider. The final model achieved a predictive accuracy of 78.78%, providing actionable insights to reduce customer turnover.
+
+2. The Data Engineering Pipeline
+Database Management: Designed a local data warehouse using PostgreSQL to store and manage 7,000+ customer records.
+
+ETL Process: Utilized SQLAlchemy and urllib in Python to establish a secure connection and automate data retrieval directly from the SQL server.
+
+Data Cleaning: Handled missing values in TotalCharges and performed data type conversion to ensure mathematical consistency.
+
+3. Machine Learning & Modeling
+Preprocessing: Applied One-Hot Encoding to categorical variables while preserving numeric integrity for MonthlyCharges and tenure.
+
+Algorithm: Implemented a Random Forest Classifier with 100 estimators.
+
+Evaluation: Achieved a weighted F1-score of 0.77, with a detailed focus on the Confusion Matrix to minimize False Negatives (missing a customer who is about to leave).
+
+4. Business Intelligence Dashboard
+Live Connection: Integrated the ML prediction table back into SQL to allow Power BI to fetch live results.
+
+Key Visuals: Created an interactive dashboard featuring Churn by Contract Type, Internet Service Treemaps, and predictive risk segments.
+
+Actionable Insight: Identified that "Month-to-month" contract holders and "Fiber Optic" users are at the highest risk, allowing the marketing team to target these segments with retention offers.
